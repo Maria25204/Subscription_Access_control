@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery Pricing Logic</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+    <img src="img/descargar (10).jpg" alt="">
+    <form>
+        
+        <h1>Subscription Access control</h1>
+        <label for="user">Enter your user name</label>
+        <input id="user" type="name" placeholder="name">
+
+        <label for="plan">What is your plan?</label>
+        <input id="plan" type="name" placeholder="plan">
+
+
+        <label for="isPaid">Do you paid your plan?</label>
+        <select name="isPaid" id="isPaid">
+            <option value="true">True</option>
+            <option value="false">False</option>
+        </select>
+
+        <button type="button" onclick="accessLevel()">Access</button>
+
+        <p id="access"></p>
+    </form>
+
+    <script src="js/index.js"></script>
+</body>
+
+</html>
